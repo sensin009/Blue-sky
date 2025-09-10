@@ -1,0 +1,5 @@
+Array
+(
+    [detail] => Amount should be between Rs 10.0 and Rs 1000.0. Please contact support@khalti.com for any query.
+    [error_key] => validation_error
+)

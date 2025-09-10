@@ -1,0 +1,107 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+}
+
+.content {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.content h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Seat Container */
+form div {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    /* Adjust the number of columns as needed */
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Seat Styles */
+.seat {
+    display: inline-block;
+    width: auto;
+    height: auto;
+    margin: 5px;
+    text-align: center;
+    line-height: 40px;
+    border: 1px solid #000;
+    cursor: pointer;
+    padding: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.available {
+    background-color: #90EE90;
+    /* LightGreen */
+}
+
+.unavailable {
+    background-color: #FF6347;
+    /* Tomato */
+    pointer-events: none;
+}
+
+.selected {
+    background-color: #FFD700;
+    /* Gold */
+}
+
+/* Button Styles */
+.blue-button {
+    background-color: blue;
+    /* Blue background */
+    color: white;
+    /* White text */
+    border: none;
+    /* No border */
+    padding: 10px 20px;
+    /* Padding for the button */
+    font-size: 16px;
+    /* Font size */
+    cursor: pointer;
+    /* Pointer cursor on hover */
+    border-radius: 5px;
+    /* Optional: rounded corners */
+}
+
+.blue-button:hover {
+    background-color: #5DADE2;
+    /* Dark blue when hovered */
+}
+
+
+.blue-button:hover {
+    background-color: darkblue;
+    /* Darker blue on hover */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .content {
+        width: 90%;
+    }
+
+    form div {
+        grid-template-columns: repeat(3, 1fr);
+        /* Adjust for smaller screens */
+    }
+}

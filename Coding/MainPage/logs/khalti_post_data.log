@@ -1,0 +1,16 @@
+Array
+(
+    [full_name_adult] => Array
+        (
+            [0] => Ankit Roka
+        )
+
+    [email] => amvltd01@gmail.com
+    [phone_number] => 9867075157
+    [flight_number] => somit
+    [class_type] => Economy
+    [selected_seats] => "E3-5"
+    [adultCount] => 1
+    [childCount] => 0
+    [user_id] => 9
+)

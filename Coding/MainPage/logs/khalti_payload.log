@@ -1,0 +1,14 @@
+Array
+(
+    [return_url] => http://localhost/your_project/payment-response.php
+    [website_url] => http://localhost/your_project/
+    [amount] => 200000
+    [purchase_order_id] => order_674c663ba6a14
+    [purchase_order_name] => Flight Ticket: Seats "E1-3, E1-4"
+    [customer_info] => Array
+        (
+            [name] => Guest
+            [email] => amvltd01@gmail.com
+        )
+
+)

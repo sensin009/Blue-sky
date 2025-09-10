@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="Contact.css">
+    <style>
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px;
+            padding: 10px;
+            font-size: 18px;
+            color: white;
+            background: linear-gradient(#ffdad5, #ffdad5);
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .back-button:hover {
+            background-color: #ff994f;
+        }
+
+        .back-button img {
+            width: 20px;
+            height: 20px;
+        }
+    </style>
+</head>
+<body>
+    
+    <button onclick="history.back()" class="back-button">
+        <img src="../ContactForm/assets/back_arrow.png" alt="Back">
+    </button>
+
+    <div class="contact-container">
+        <form action="https://api.web3forms.com/submit" method="POST" class="contact-left">
+            <div class="contact-left-title">
+                <h2>Get in touch</h2>
+                <hr>
+            </div>
+            <input type="hidden" name="access_key" value="b968d634-cd64-4688-a004-2bc0a66b2957">
+            <input type="text" name="name" class="contact-input" placeholder="Your Name" required>
+            <input type="email" name="email" class="contact-input" placeholder="Your Email" required>
+            <input type="text" name="subject" class="contact-input" placeholder="Your Subject" required>
+            <textarea name="Message" id="message" class="contact-input" placeholder="Your Message"></textarea>
+            <button type="submit">Submit<img src="../ContactForm/assets/arrow_icon.png" alt=""></button>
+        </form>
+        <div class="contact-right">
+            <img src="../ContactForm/assets/right_img.png" alt="">
+        </div>
+    </div>
+
+</body>
+</html>

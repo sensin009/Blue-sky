@@ -1,0 +1,124 @@
+/* Basic styles for the table */
+h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    padding: 15px;
+    /* Increased padding for better spacing */
+    border: 1px solid #ddd;
+    /* Light border for table cells */
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+    /* Light gray background for headers */
+    color: #333;
+    /* Darker text color for contrast */
+    font-weight: bold;
+}
+
+/* Hover effect for rows */
+tr:hover {
+    background-color: #f9f9f9;
+    /* Light hover effect */
+}
+
+.section__container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 5rem 1rem;
+}
+
+
+
+/* Responsive styles */
+@media screen and (max-width: 600px) {
+
+    table,
+    thead,
+    tbody,
+    th,
+    td,
+    tr {
+        display: block;
+        /* Make each element a block */
+    }
+
+    th {
+        display: none;
+        /* Hide header on small screens */
+    }
+
+    tr {
+        margin-bottom: 10px;
+        /* Space between rows */
+        border-bottom: 1px solid #ddd;
+        /* Add bottom border for separation */
+    }
+
+    td {
+        text-align: right;
+        position: relative;
+        padding-left: 50%;
+        /* Add space for label */
+        border: none;
+        /* Remove borders on small screens */
+        border-bottom: 2px solid #ddd;
+        /* Increase bottom border thickness for mobile */
+        margin: 0;
+        /* Remove margins to avoid extra spacing */
+    }
+
+    td::before {
+        content: attr(data-label);
+        /* Show label */
+        position: absolute;
+        left: 10px;
+        /* Position label */
+        width: calc(50% - 20px);
+        /* Adjust width for better spacing */
+        padding-left: 10px;
+        /* Add padding for label */
+        text-align: left;
+        font-weight: bold;
+        color: #666;
+        /* Gray color for labels */
+    }
+}
+
+/* Button styles */
+.book-now {
+    background-color: #4CAF50;
+    /* Green background */
+    color: white;
+    /* White text */
+    border: none;
+    padding: 10px 20px;
+    /* Increased padding for buttons */
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+    /* Rounded corners */
+    transition: background-color 0.3s;
+    /* Smooth transition for hover effect */
+}
+
+.book-now:hover {
+    background-color: #45a049;
+    /* Darker green on hover */
+}
